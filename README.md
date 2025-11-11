@@ -2,7 +2,7 @@
 
 **Business Goal**: Automate the initial screening of resumes to identify top candidates faster, reduce bias, and free up HR team capacity.
 
-**Tools**: OpenAI GPT-4, No-Code Automation (Make.com/Zapier), Applicant Tracking System (ATS) APIs
+**Tools**: Gemini Gemini 1.5, No-Code Automation (Make.com/Zapier), Applicant Tracking System (ATS) APIs
 
 **Business Impact**: Reduces time-to-hire by 40%, saves 20 hours of recruiter time per week, and improves quality of shortlist by 30%.
 
@@ -58,4 +58,4 @@ An AI-powered workflow that automates resume screening:
 **Date**: January 2025  
 **Status**: Production-Ready
 
-**Note**: Requires OpenAI API key. Ensure compliance with GDPR and local data protection laws when processing candidate data.
+**Note**: Requires Google Gemini AI key. Ensure compliance with GDPR and local data protection laws when processing candidate data.
