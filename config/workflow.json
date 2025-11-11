@@ -1,0 +1,57 @@
+{
+  "workflow_name": "AI HR Resume Screener",
+  "description": "Automates the screening of resumes against job descriptions to score and rank candidates.",
+  "tools_compatible": [
+    "Make.com",
+    "Zapier",
+    "n8n"
+  ],
+  "inputs": {
+    "resume_source": "Email attachment (e.g., Gmail) or ATS webhook (e.g., Greenhouse)",
+    "job_description": "Text input or URL to job posting",
+    "openai_api_key": "${OPENAI_API_KEY}",
+    "shortlist_threshold": 85
+  },
+  "steps": [
+    {
+      "id": 1,
+      "action": "trigger_new_application",
+      "tool": "Gmail / Greenhouse Webhook"
+    },
+    {
+      "id": 2,
+      "action": "parse_resume_text",
+      "tool": "Document Parser"
+    },
+    {
+      "id": 3,
+      "action": "analyze_and_score_resume",
+      "tool": "OpenAI GPT-4"
+    },
+    {
+      "id": 4,
+      "action": "structure_candidate_data",
+      "tool": "Data Transformer"
+    },
+    {
+      "id": 5,
+      "action": "filter_shortlist",
+      "tool": "Filter / Router"
+    },
+    {
+      "id": 6,
+      "action": "add_to_shortlist_sheet",
+      "tool": "Google Sheets / Airtable"
+    },
+    {
+      "id": 7,
+      "action": "notify_hiring_manager",
+      "tool": "Email / Slack"
+    }
+  ],
+  "business_value": {
+    "time_saved": "20 hours/week of manual resume review",
+    "cost_reduction": "95% cost savings vs. manual screening effort",
+    "roi": "Reduces time-to-hire by 40%, improves quality of shortlist"
+  }
+}

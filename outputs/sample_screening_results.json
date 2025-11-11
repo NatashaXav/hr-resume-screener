@@ -1,0 +1,24 @@
+{
+  "job_description_file": "jd_marketing_analyst_uk.txt",
+  "screening_date": "2025-01-12T10:00:00Z",
+  "total_candidates_screened": 2,
+  "candidate_rankings": [
+    {
+      "fit_score": 92,
+      "summary": "Highly experienced Marketing Analyst with 5 years at a leading UK e-commerce firm. Strong proficiency in Google Analytics, SQL, and Tableau.",
+      "extracted_skills": [
+        "Google Analytics",
+        "SQL",
+        "Tableau",
+        "A/B Testing",
+        "SEO/SEM"
+      ],
+      "missing_skills": [
+        "Python"
+      ],
+      "overall_assessment": "Excellent fit. Meets all technical requirements with UK market experience.",
+      "resume_filename": "candidate_jane_doe.pdf",
+      "analysis_date": "2025-01-12T09:55:10Z"
+    }
+  ]
+}
